@@ -1,5 +1,5 @@
 <!-- ===== HEADER ===== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:7F5AF0&height=170&section=header&text=hi,%20i'm%20afa%20✦&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:7F5AF0&height=170&section=header&text=Hi%20I%20am%20Afaaf&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%"/>
 
 <p align="center"><b>developer & designer ✦ building apps, games & websites</b></p>
 
