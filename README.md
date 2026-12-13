@@ -51,3 +51,4 @@ I'm always excited to work on projects that push me to learn something new.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:0d0d0d&height=100&section=footer" width="100%"/>
 
 
+
