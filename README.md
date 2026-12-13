@@ -17,25 +17,28 @@ I'm always excited to work on projects that push me to learn something new.
 
 <table>
   <tr>
-    <th align="left">📱 Mobile</th>
-    <th align="left">🎮 Games</th>
-    <th align="left">🌐 Web & AI</th>
+    <th align="left">💻 Languages</th>
+    <th align="left">🧩 Frameworks & Engines</th>
+    <th align="left">🗄️ Databases & Tools</th>
   </tr>
   <tr>
     <td valign="top">
+      <img src="https://img.shields.io/badge/JavaScript-141414?style=flat-square&logo=javascript&logoColor=9B7BFF"/>
+      <img src="https://img.shields.io/badge/C%2B%2B-141414?style=flat-square&logo=cplusplus&logoColor=9B7BFF"/>
       <img src="https://img.shields.io/badge/Dart-141414?style=flat-square&logo=dart&logoColor=9B7BFF"/>
-      <img src="https://img.shields.io/badge/Flutter-141414?style=flat-square&logo=flutter&logoColor=9B7BFF"/>
-      <img src="https://img.shields.io/badge/Firebase-141414?style=flat-square&logo=firebase&logoColor=9B7BFF"/>
-    </td>
-    <td valign="top">
-      <img src="https://img.shields.io/badge/Unreal_Engine-141414?style=flat-square&logo=unrealengine&logoColor=9B7BFF"/>
-      <img src="https://img.shields.io/badge/Blueprints-141414?style=flat-square&logo=unrealengine&logoColor=9B7BFF"/>
+      <img src="https://img.shields.io/badge/Python-141414?style=flat-square&logo=python&logoColor=9B7BFF"/>
+      <img src="https://img.shields.io/badge/HTML-141414?style=flat-square&logo=html5&logoColor=9B7BFF"/>
+      <img src="https://img.shields.io/badge/CSS-141414?style=flat-square&logo=css&logoColor=9B7BFF"/>
     </td>
     <td valign="top">
       <img src="https://img.shields.io/badge/React-141414?style=flat-square&logo=react&logoColor=9B7BFF"/>
-      <img src="https://img.shields.io/badge/HTML-141414?style=flat-square&logo=html5&logoColor=9B7BFF"/>
-      <img src="https://img.shields.io/badge/CSS-141414?style=flat-square&logo=css&logoColor=9B7BFF"/>
-      <img src="https://img.shields.io/badge/Python-141414?style=flat-square&logo=python&logoColor=9B7BFF"/>
+      <img src="https://img.shields.io/badge/Flutter-141414?style=flat-square&logo=flutter&logoColor=9B7BFF"/>
+      <img src="https://img.shields.io/badge/FastAPI-141414?style=flat-square&logo=fastapi&logoColor=9B7BFF"/>
+      <img src="https://img.shields.io/badge/Unreal_Engine-141414?style=flat-square&logo=unrealengine&logoColor=9B7BFF"/>
+    </td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/MongoDB-141414?style=flat-square&logo=mongodb&logoColor=9B7BFF"/>
+      <img src="https://img.shields.io/badge/Firebase-141414?style=flat-square&logo=firebase&logoColor=9B7BFF"/>
       <img src="https://img.shields.io/badge/Oracle_SQL-141414?style=flat-square&logo=oracle&logoColor=9B7BFF"/>
       <img src="https://img.shields.io/badge/Figma-141414?style=flat-square&logo=figma&logoColor=9B7BFF"/>
     </td>
