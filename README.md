@@ -5,9 +5,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1000&color=9B7BFF&center=true&vCenter=true&width=520&lines=developer+%26+designer+✦;building+apps%2C+games+%26+satellites;currently+shipping+Flutter+%2B+Unreal+projects" />
 </p>
 
+---
+
 ## ✦ About Me
 
 I'm a final-semester student at the **University of Bahrain** who loves building things people actually enjoy using: mobile apps, games, websites, and even a satellite payload.
+
+When I'm not coding, I'm designing in Figma, experimenting in Unreal Engine, or working as mechanical lead on my CanSat team **AstroCoder** 🛰️
 
 I'm always excited to work on projects that push me to learn something new.
 
@@ -41,36 +45,6 @@ I'm always excited to work on projects that push me to learn something new.
     </td>
   </tr>
 </table>
-
----
-
-## ✦ Experience
-
-<img src="https://img.shields.io/badge/2026-7F5AF0?style=for-the-badge"/>
-
-**Mechanical Lead · CanSat Satellite Payload**
-*at AstroCoder (University of Bahrain)*
-Leading the mechanical design of a miniature satellite payload for the CanSat competition, including the structure, the recovery system, and the mechanical side of the design reviews.
-
-<img src="https://img.shields.io/badge/2026-7F5AF0?style=for-the-badge"/>
-
-**Developer · UniVerse & UniverseAI**
-*in collaboration with [@AmeenaRaed](https://github.com/AmeenaRaed)*
-Worked on UniVerse, a Dart/Flutter app, and its Python-based AI companion project, UniverseAI.
-→ [UniVerse](https://github.com/AmeenaRaed/UniVerse) · [UniverseAI](https://github.com/AmeenaRaed/UniverseAI)
-
-<img src="https://img.shields.io/badge/2025–2026-7F5AF0?style=for-the-badge"/>
-
-**Game Developer · Unreal Engine Projects  · Unity**
-*personal projects*
-Worked on games in Unreal Engine & Unity with Blueprints
-
-<img src="https://img.shields.io/badge/2026-7F5AF0?style=for-the-badge"/>
-
-**Web Developer · KIKI's Website**
-*personal project*
-Designed and built a themed website in React.
-→ [KIKI-s-website](https://github.com/afaaf09/KIKI-s-website)
 
 ---
 
