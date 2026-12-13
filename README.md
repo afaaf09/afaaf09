@@ -11,8 +11,6 @@
 
 I'm a final-semester student at the **University of Bahrain** who loves building things people actually enjoy using: mobile apps, games, websites, and even a satellite payload.
 
-When I'm not coding, I'm designing in Figma, experimenting in Unreal Engine, or working as mechanical lead on my CanSat team **AstroCoder** 🛰️
-
 I'm always excited to work on projects that push me to learn something new.
 
 ---
@@ -58,13 +56,6 @@ Leading the mechanical design of a miniature satellite payload for the CanSat co
 
 <img src="https://img.shields.io/badge/2026-7F5AF0?style=for-the-badge"/>
 
-**Mobile Developer · Coffee Comparison App**
-*at ITCS 444 team project*
-Building a Flutter + Firebase app for comparing coffee shops, including authentication and app structure.
-→ [itcs444-coffee-app](https://github.com/afaaf09/itcs444-coffee-app)
-
-<img src="https://img.shields.io/badge/2026-7F5AF0?style=for-the-badge"/>
-
 **Developer · UniVerse & UniverseAI**
 *in collaboration with [@AmeenaRaed](https://github.com/AmeenaRaed)*
 Worked on UniVerse, a Dart/Flutter app, and its Python-based AI companion project, UniverseAI.
@@ -72,9 +63,9 @@ Worked on UniVerse, a Dart/Flutter app, and its Python-based AI companion projec
 
 <img src="https://img.shields.io/badge/2025–2026-7F5AF0?style=for-the-badge"/>
 
-**Game Developer · Unreal Engine Projects**
+**Game Developer · Unreal Engine Projects  · Unity**
 *personal projects*
-Built multiple small games in Unreal Engine with Blueprints, including a marble-shooting minigame and a hub world that uses level streaming.
+Worked on games in Unreal Engine & Unity with Blueprints
 
 <img src="https://img.shields.io/badge/2026-7F5AF0?style=for-the-badge"/>
 
