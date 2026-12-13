@@ -5,8 +5,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1000&color=9B7BFF&center=true&vCenter=true&width=520&lines=developer+%26+designer+✦;building+apps%2C+games+%26+satellites;currently+shipping+Flutter+%2B+Unreal+projects" />
 </p>
 
----
-
 ## ✦ About Me
 
 I'm a final-semester student at the **University of Bahrain** who loves building things people actually enjoy using: mobile apps, games, websites, and even a satellite payload.
